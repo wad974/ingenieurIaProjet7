@@ -288,7 +288,7 @@ curl http://localhost:8000/health
 curl http://localhost:8000/
 ```
 
-## Adaptation du cours OpenClassrooms
+## Adaptation
 
 - `utils/query_classifier.py` reprend le `QueryClassifier` du dépôt du cours
   (heuristiques + classification LLM) pour router **RAG vs DIRECT**.
