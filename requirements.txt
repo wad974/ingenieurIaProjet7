@@ -7,7 +7,7 @@ httpx==0.28.1
 # --- Conversion des sources en Markdown (flux d'ingestion) -------------------
 pymupdf4llm==2.1
 pymupdf==2.1
-pypdf==7.1.1
+pypdf==7.2.0
 mammoth==1.13.0
 markdownify==1.2.4
 beautifulsoup4==4.15.0
